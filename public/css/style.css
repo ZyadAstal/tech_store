@@ -1,0 +1,230 @@
+/* =====================
+   إعدادات عامة
+===================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    background: #f6f6f6;
+    color: #333;
+}
+
+/* =====================
+   Navbar
+===================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 25px;
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar .brand {
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+}
+
+.nav-links a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+/* =====================
+   Container
+===================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+/* =====================
+   Search
+===================== */
+.search input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+
+/* =====================
+   Sections
+===================== */
+section {
+    margin-bottom: 45px;
+}
+
+section h3 {
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+/* =====================
+   Grid (Products)
+===================== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+/* =====================
+   Product Card
+===================== */
+.card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.card h4 {
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.card p {
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+/* =====================
+   Buttons & Links
+===================== */
+button {
+    width: 100%;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 9px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.card a {
+    display: block;
+    margin-top: 8px;
+    text-decoration: none;
+    color: #007bff;
+    font-size: 14px;
+}
+
+/* =====================
+   Alerts
+===================== */
+.alert {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+/* =====================
+   Product Details Page
+===================== */
+.product-detail {
+    background: #fff;
+    padding: 25px;
+    border-radius: 6px;
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.product-detail img {
+    width: 320px;
+    height: auto;
+    object-fit: contain;
+}
+
+.product-detail h2 {
+    margin-top: 0;
+}
+
+/* =====================
+   Cart Page
+===================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background: #f0f0f0;
+}
+
+/* =====================
+   Footer
+===================== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ffffff;
+    border-top: 1px solid #ddd;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* =====================
+   Responsive
+===================== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .product-detail {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-detail img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
